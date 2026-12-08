@@ -1,6 +1,6 @@
 # SPiKaRDolRa Develop
 
-Full stack developer based in Chiang Mai, Thailand. I have 5+ years of experience building production web, mobile and backend systems with Go, Node.js, TypeScript, React, Vue and Flutter.
+Full stack developer. I have experiences building production web, mobile and backend systems with Go, Node.js, TypeScript, React, Vue and Flutter.
 
 Most recently I worked on IoT and video-surveillance platforms for government clients. I owned the Flutter mobile app as the team's only Flutter engineer, set up the web app's design system and built Go backend features.
 
@@ -44,7 +44,3 @@ Open to full-time roles (remote or hybrid) and 3 to 12 month contracts.
 - **Video and IoT:** WebRTC, HLS, Kafka, InfluxDB
 - **DevOps:** Docker, Kubernetes, GitHub Actions, GitLab CI, Google Cloud Run, Cloudflare
 - **Testing:** Playwright, Jest, Vitest, Flutter testing, Go unit testing
-
-## How I work
-
-Every feature starts as a short design document with clear acceptance criteria. I build against it with AI coding tools, and a change counts as done only when its tests and automated checks pass.
